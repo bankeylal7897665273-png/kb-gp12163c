@@ -1,2 +1,2 @@
-# kb-gp12163c
-i12163 git channel probe seed
+# kb-gp12163
+i12163 git channel probe
