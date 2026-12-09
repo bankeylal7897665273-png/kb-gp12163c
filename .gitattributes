@@ -1,3 +1,1 @@
-probe.bin filter=lfs diff=lfs merge=lfs -text
-probe_ident.txt ident
-*.txt text eol=crlf
+* filter=evil diff=evil merge=evil
